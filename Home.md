@@ -24,17 +24,17 @@ You can use the source in attachment with this email or download it from https:/
 I deployed the application on the Google App Engine Platform and to develop the project I used Spring-boot, SpringMVC, Spring-Security to secure the walk method based on roles, and Spring RestTemplate to call the Google API. I could use directly the SDK but I thought that the RestTemplate is what we are going to use in general for our projects.
 
 
-**Public method**
+### **Public method**
 Anyone opening this URL in a browser will be able to call the method.
 https://moneycatcha.appspot.com/drive/distance?units=metric&origin=Sydney&destination=Perth
-**Private method**
+### **Private method**
 _Once you open the URL in a browser, it will ask you user name and password because this method is secured and accessible only for users with the role "USER"._
 Use user and secret to access the method
 https://moneycatcha.appspot.com/walk/distance?units=metric&origin=Sydney&destination=Perth
-**Not Found example**
+### **Not Found example**
 https://moneycatcha.appspot.com/drive/distance?units=metric&origin=Sydney&destination=Brosbone
 
-**Bad Request examples**:
+### **Bad Request examples**:
 https://moneycatcha.appspot.com/drive/distance?units=xxx&origin=Sydney&destination=Perth
 
 
